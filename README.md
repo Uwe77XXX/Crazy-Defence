@@ -1,2 +1,3 @@
-# Crazy Defence 0.4
-GitHub Pages: alle Dateien inklusive art/ in main/root hochladen. Grafikupdate auf Basis 0.3, unveränderte Spielwerte. Vier vorhandene Landschaften auf 2560×1440 hochskaliert und mit feiner Textur ergänzt (keine neuen fotorealistischen Originale). Unsichtbares Raster. Animierte Vektorstationen in art/towers.js, freundliche Partikeleffekte statt Laserlinien. Original-art.js unverändert. Browser-Test ausstehend. Gegner-Gesichter unverändert; Banane stoppt weiterhin statt physisch zurückzurutschen.
+Crazy Defence 0.4.1
+
+Nur index.html im Repository ersetzen. Alle Grafiken und Skripte sind eingebettet. Alte Dateien werden nicht benötigt. Spielmechanik unverändert gegenüber 0.4.

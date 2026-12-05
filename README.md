@@ -1,0 +1,3 @@
+# Crazy Defence 0.1
+Eigenständiger Prototyp. GitHub Pages: alle Dateien in Repository Crazy-Defence hochladen, Settings > Pages > main / root. Keine externen Bibliotheken.
+Originalgrafiken: art(), names und em unverändert aus Number Rush Duell 1.7; Item-Emojis entsprechend der Originaldefinition. Friedensanimation mit Herzen; Originalgesichter bleiben unverändert. 5 Items, 3 Upgrade-Stufen, dynamische Wege, 30 Sekunden Vorbereitung, 15 Basisleben, 240 Start-FP. Werte sind Testannahmen. Banane stoppt kurz statt physikalisch zurückzurutschen. Magnet verlangsamt ohne eigene Chaos-Reduktion. Kein Portal, kein Friedensbotschafter. JavaScript-Syntax geprüft; realer Handytest offen.
